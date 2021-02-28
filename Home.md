@@ -1,5 +1,7 @@
 ![Logo BibBuddy](https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/Design/Logo/BibBuddy.png)
 
+In our wiki we list important information from our [Google Docs](https://docs.google.com/document/d/1IV0SPfmcvTkGlfR12uDs1esOMOgARK4CT_2VQowh3iM).
+
 ## Vision
 We expand the knowledge of the world through your thoughts!
 
