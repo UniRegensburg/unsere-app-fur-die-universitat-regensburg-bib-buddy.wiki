@@ -6,7 +6,7 @@
 * A user can create a new shelf to store books and notes.
 * A user can rename a shelf by left to right swipe or with the option menu when one shelf is selected.
 * A user can delete a shelf with all of its contents (books, notes) with right to left swipe or in the options menu when at least one shelf is selected.
-* A user can share the whole library in `BibTeX` format where all books, their information and all their text notes are combined into one note are exported.
+* A user can share the whole library in BibTeX format where all books, their information and all their text notes are combined into one note are exported.
 
 <p align="center">
 <img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/Library.png">
@@ -19,7 +19,7 @@
 * A user can change all the information of a book like title, ISBN, and author.
 * A user can delete a book with all of its notes.
 * A user can export the containing books of the selected shelf.
-* A user can import a `BibTeX` file to save the containing books in the selected shelf.
+* A user can import a BibTeX file to save the containing books in the selected shelf.
 * A user can create a new book by clicking on the + Button. A user can then select how s/he wants to add a book. Three features to add a new book are described below.
 
 <p align="center">
@@ -28,9 +28,9 @@
 
 ## Add Book with Barcode Scanner
 * A user can scan the ISBN of a book to add it.
-* When the ISBN of the book is found in the API the book gets added to the database.
+* When the ISBN of the book is found in the API the book gets added to the database if the user clicks on the confirm button in the book information view.
 * If not the user gets a message that the ISBN of the book was not found.
-* After successfully scanning a barcode that exists, the barcode scanner is closed. If the ISBN exists the data of the added book is shown as the book form so that the user can see and modify incorrect data. 
+* After successfully scanning a barcode that exists in the API the book information from the API is shown. A user can see and modify incorrect data. Afterwards a user can scan another barcode again. Like this a user can scan multiple books after another.
 
 ## Add Book with Online Search
 * A user can type the ISBN of a book to add it.
