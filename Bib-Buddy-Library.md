@@ -1,7 +1,7 @@
-# Shelves Screen
-* A user sees all created shelves where the books and notes are stored. 
+# Shelf Overview / Library
+* In the Library you see all of your created shelves where the books and notes are stored. 
 * The number of stored books and notes of a shelf are displayed.
-* A user can get help what s/he can do in the shelf overview.
+* If you need help what you can do here select the help in the menu. 
 * A user can sort shelves alphabetically (ascending, descending) and by modification dates (latest, oldest).
 * A user can create a new shelf to store books and notes.
 * A user can rename a shelf by left to right swipe or with the option menu when one shelf is selected.
@@ -12,7 +12,7 @@
 <img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/Library.png">
 </p>
 
-# Book Screen
+# Book Overview
 * When clicking on a shelf in the shelf overview a user sees all the books of that shelf.
 * A user can get help what s/he can do in the book overview.
 * A user can sort books alphabetically (ascending, descending) and by modification dates (latest, oldest).
