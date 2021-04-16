@@ -48,6 +48,10 @@
 * Afterwards a AuthorFormFragment is shown were a user can enter the data of the author with the title, first name and last name of the author.
 * After adding the author the Author Fragment is opened where the user gets an overview of the added authors.
 
+<p align="center">
+<img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/Library.png">
+</p>
+
 # Note Overview
 * When clicking on a book in the book overview a user sees all the notes of that book.
 * A user can get help what s/he can do in the note overview.
@@ -65,3 +69,8 @@
 * When a user uses the back button while recording the audio file is saved. 
 * When a user clicks on the recording button and after after sometime again the file is also saved. 
 * If a user clicks on the record button again a new audio file will be recorded. Like that multiple audio files can be recorded one after another.
+
+<p align="center">
+<img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/LibraryNotesScreen.png">
+</p>
+
