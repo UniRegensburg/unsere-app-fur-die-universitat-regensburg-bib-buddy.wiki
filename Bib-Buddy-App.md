@@ -31,7 +31,7 @@
 * When you want more information for import and sharing BibTeX files click [here](https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/wiki/Bib-Buddy-Import-and-Export).
 
 <p align="center">
-<img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/LibraryOverview.png">
+<img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/LibraryHelp.png">
 </p>
 
 # Notes
@@ -42,4 +42,9 @@
 
 <p align="center">
 <img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/Notes.png">
+</p>
+
+# Impressum
+<p align="center">
+<img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/Impressum.png">
 </p>
