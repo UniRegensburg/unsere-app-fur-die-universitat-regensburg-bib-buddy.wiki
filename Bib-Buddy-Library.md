@@ -49,7 +49,7 @@
 * After adding the author the Author Fragment is opened where the user gets an overview of the added authors.
 
 <p align="center">
-<img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/Library.png">
+<img src="https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/blob/dev/ScreenshotsWiki/LibraryBookAdd.png">
 </p>
 
 # Note Overview
