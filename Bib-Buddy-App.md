@@ -13,7 +13,7 @@
 # [Library Screen](https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-bib-buddy/wiki/Bib-Buddy-Library)
 * In the Library you can manage your shelves, books and notes, each on a separate level.
 * In the first level you can manage your shelves. You can also share your whole library with books with others.
-* If you click on an existing shelf you get to the books in your shelf if they exist. In here you can import a `BibTeX` file with books. Also you can share your books. 
+* If you click on an existing shelf you get to the books in your shelf if they exist. In here you can import a BibTeX file with books. Also you can share your books. 
 * When you click on an existing book you can see your notes for the book. In here you can share your current book with others.
 
 
